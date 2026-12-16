@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // CLI for the humanizer check. Usage: node check.mjs <input.json>   (or "-" to read the JSON from stdin)
 // The input is { "mode": "read|screen|speech", "before": "...", "after": "...", "runMode"?: "suggest|auto", "type"?: "..." }.
-// Prints the verdict JSON to stdout. Exit 0 when ok, 1 when broken, 2 for bad usage (one plain line on stderr).
+// Prints the verdict as one line of JSON to stdout (compact, to save tokens). Exit 0 when ok, 1 when broken, 2 for bad usage (one plain line on stderr).
 // Writes nothing. Prefer a file over stdin: some Windows shells mangle accents in piped text.
 import { readFileSync } from 'node:fs'
 import { humanizeCheck } from './humanize.mjs'
@@ -36,5 +36,5 @@ try {
 } catch (e) {
   fail(e.message)
 }
-process.stdout.write(`${JSON.stringify(verdict, null, 2)}\n`)
+process.stdout.write(`${JSON.stringify(verdict)}\n`)
 process.exitCode = verdict.ok ? 0 : 1

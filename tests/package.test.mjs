@@ -28,18 +28,18 @@ test('SKILL.md frontmatter is valid and tag-free', () => {
   const m = text.match(/^---\n([\s\S]*?)\n---\n/)
   assert.ok(m, 'frontmatter block')
   const lines = m[1].split('\n')
-  assert.equal(lines.length, 2)
+  assert.equal(lines.length, 3)
   assert.equal(lines[0], 'name: humanize-ptbr')
-  assert.ok(lines[1].startsWith('description: Use when '))
+  assert.ok(lines[1].startsWith('description: Use only when invoked directly'))
+  assert.equal(lines[2], 'disable-model-invocation: true')
   const desc = lines[1].slice('description: '.length)
   assert.doesNotMatch(desc, /[<>]/)
   assert.doesNotMatch(desc, /: /) // a ": " would break a plain YAML scalar
   assert.doesNotMatch(desc, / #/)
   assert.match(desc, /humaniza este texto/)
-  assert.match(desc, /make-video/)
   assert.ok(desc.length < 1024)
   const words = text.split(/\s+/).filter(Boolean).length
-  assert.ok(words >= 600 && words <= 1300, `words ${words}`)
+  assert.ok(words >= 300 && words <= 700, `words ${words}`)
 })
 
 test('SKILL.md keeps its rules, the credit and both check paths', () => {
