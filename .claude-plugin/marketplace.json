@@ -1,0 +1,16 @@
+{
+  "name": "skill-humanize-ptbr",
+  "owner": {
+    "name": "lukeware-hub"
+  },
+  "metadata": {
+    "description": "skill-humanize-ptbr: Claude Code skill that rewrites Brazilian Portuguese text so it sounds less like AI, keeping every fact, with a bundled checker for facts, AI tells and rhythm."
+  },
+  "plugins": [
+    {
+      "name": "skill-humanize-ptbr",
+      "source": "./",
+      "version": "0.1.0"
+    }
+  ]
+}

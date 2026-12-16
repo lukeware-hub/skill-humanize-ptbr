@@ -1,0 +1,16 @@
+{
+  "name": "skill-humanize-ptbr",
+  "version": "0.1.0",
+  "description": "Claude Code skill that rewrites Brazilian Portuguese text so it sounds less like AI, keeping every fact, with a bundled checker for facts, AI tells and rhythm.",
+  "author": {
+    "name": "lukeware-hub"
+  },
+  "homepage": "https://github.com/lukeware-hub/skill-humanize-ptbr",
+  "repository": "https://github.com/lukeware-hub/skill-humanize-ptbr",
+  "license": "MIT",
+  "keywords": [
+    "skill",
+    "pt-br",
+    "humanizer"
+  ]
+}
