@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.0 - 2026-12-16
+
+Lower token cost.
+
+**Changed**
+- The skill runs only when invoked as `/humanize-ptbr` (`disable-model-invocation: true`); its description no longer loads in every session.
+- SKILL.md is shorter, forbids subagents and no longer reads reference.md (grep one flag only when unclear); at most 1 fix round.
+- `check.mjs` prints the verdict as one line of JSON.
+
 ## 0.1.0 - 2026-12-16
 
 First public version, extracted from the luke-film-studio plugin.
